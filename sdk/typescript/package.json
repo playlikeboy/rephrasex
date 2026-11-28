@@ -1,0 +1,11 @@
+{
+  "name": "@rephrasex/sdk",
+  "version": "0.1.0",
+  "description": "TypeScript client for the RephraseX deterministic content adaptation API",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": { "build": "tsc -p tsconfig.json" },
+  "devDependencies": { "typescript": "^5.5.0" }
+}
